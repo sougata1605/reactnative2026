@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { Text, View, StyleSheet,Image,TextInput } from "react-native";
+import {Text, View,Image } from "react-native";
 
 const Index = () => {
   return (
@@ -10,12 +10,14 @@ const Index = () => {
       <text>
         Subhas chandra chatterjee 
       </text>
-<view><text>  Shanta chatterjee</text></view>
+<view><text>  Shanta chatterjee</text>
+
+</view>
     
 
 <Image
   source={require('../../assets/images/1789721838294.jpg')}
-  style={{ height: 100, width: 100 }}
+  style={{ height: 200, width: 200 }}
 />
 
 
@@ -29,13 +31,6 @@ const Index = () => {
 }
 
 
-const styles = StyleSheet.create({
-  input: {
-    height: 40,
-    margin: 12,
-    borderWidth: 1,
-    padding: 10,
-  },
-});
+
 
 export default Index
